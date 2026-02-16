@@ -1,0 +1,106 @@
+========================================
+DeepStation Echo
+Player Guide
+========================================
+
+You are an independent technician sent to perform final systems checks
+on DeepStation Echo — a newly constructed deep-orbit space station
+designed for long-term habitation and research.
+
+However, something is wrong.
+
+The two stationed crew members have not responded in over two weeks.
+Systems show irregularities. Doors are sealed. Logs are incomplete.
+
+Your mission:
+Explore the station. Investigate the malfunction.
+Find the crew — or uncover what happened.
+
+---
+
+## BASIC COMMANDS
+
+Type commands to interact with the world.
+
+Movement & Exploration:
+go <direction>
+Move between rooms (north, south, east, west, up, down).
+
+look
+Examine your surroundings.
+
+look in <container>
+Inspect the contents of containers.
+
+Inventory:
+take <item>
+Pick up an item.
+
+drop <item>
+Drop an item.
+
+inventory (or i)
+View what you're carrying.
+
+Interaction:
+use <item>
+Activate or interact with usable objects.
+
+read <item>
+Read logs, documents, or notes.
+
+interact
+Some objects require direct interaction rather than "use".
+
+Containers & Equipment:
+open <container>
+Open locked or closed containers.
+
+put <item> in <container>
+Store items inside containers.
+
+wear <item>
+Equip wearable items.
+
+remove <item>
+Remove worn equipment.
+
+Crafting & Combination:
+combine <item1> with <item2>
+Create new tools or objects by combining items.
+
+quit
+Exit the game.
+
+---
+
+## SPECIAL INTERACTIONS
+
+- Some rooms or passages are locked.
+- Certain tools are required to progress.
+- Terminals may allow programming or item retrieval.
+- Containers may be hidden or require specific keys.
+- Some puzzles require creative item combinations.
+- Wearing specific equipment may unlock new actions or access.
+
+---
+
+## GAME TIPS
+
+- Revisit previously explored areas — environments may change.
+- Read item descriptions carefully; they often contain clues.
+- Not everything can be taken — but many things can be interacted with.
+- Use your inventory creatively.
+- Some obstacles require experimentation and logical thinking.
+- Progress may depend on combining or using items correctly.
+
+---
+
+## YOUR OBJECTIVE
+
+- Explore all accessible areas of DeepStation Echo.
+- Locate the missing crew.
+- Reactivate essential systems.
+- Uncover the truth hidden within the station.
+
+Good luck, Investigator.
